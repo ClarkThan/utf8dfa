@@ -24,7 +24,15 @@
 
 ## 用法
 
+需要 Go 1.26 或更高版本。
+
+```bash
+go get github.com/ClarkThan/utf8dfa
+```
+
 ```go
+import "github.com/ClarkThan/utf8dfa"
+
 ok := utf8dfa.Valid(data) // data 为 []byte，等价于 utf8.Valid(data)
 rs := utf8dfa.Runes(s)    // s 为 string，等价于 []rune(s)
 ```
@@ -84,3 +92,7 @@ go test -run xxx -bench Runes .
 | `utf8dfa.go`、`table.go`、`lanes.go` | 按原文方案实现的 32 位版本，用于基准对比 |
 
 修改生成器后运行 `go generate ./...`。
+
+## 许可证
+
+[MIT](LICENSE)
